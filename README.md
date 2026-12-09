@@ -1,19 +1,16 @@
 
 # David Gengler
 
-Marketing and growth leader with 14+ years across DTC, e-commerce, and SaaS. Based in St. Louis, MO.
-
-I work on performance marketing and measurement and I write about what I learn along the way at davidgengler.com.
+Marketing and growth leader with over a decade across B2C and B2B industries. Based in St. Louis, MO (pro-provel on pizza).
 
 ## Current Projects
 
-- **Kickin.io**: pixel and event health monitoring for performance marketers running GA4, Meta, and Google Ads. It's meant to detect and notify users of broken tracking on a site and prevent wasted ad spend.
+- **Kickin.io**: pixel, event, and parameter monitoring tool for performance marketers and agencies running GA4, Meta, TikTok, and Google Ads currently. It's meant to detect and notify users of broken tracking on a site and prevent wasted ad spend.
 - **Job Search** currently looking for my next full-time, in-house marketing role.
 
 ## Background
 
-- VP of Marketing at Visibly. Started as Director of Marketing & Growth at Lensabl and moved into the VP role after the acquisition.
-- Directed 10+ agencies and contractors across a multi-brand DTC portfolio.
+- Most recently VP of Marketing at Visibly. Other roles include director of marketing, digital marketing manager, paid search strategist, and others.
 
 ## Find me
 
